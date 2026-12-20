@@ -1,0 +1,54 @@
+{
+  "portfolio_name": "Balanced Growth & Tech Portfolio",
+  "owner": "Retail Investor",
+  "currency": "USD",
+  "investment_horizon": "Long-term (5-10 years)",
+  "risk_profile": "Moderate-Growth",
+  "holdings": [
+    {
+      "ticker": "AAPL",
+      "company_name": "Apple Inc.",
+      "sector": "Technology",
+      "quantity": 25,
+      "purchase_price": 175.00,
+      "invested_amount": 4375.00,
+      "purchase_date": "2024-03-15"
+    },
+    {
+      "ticker": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "sector": "Technology",
+      "quantity": 12,
+      "purchase_price": 410.00,
+      "invested_amount": 4920.00,
+      "purchase_date": "2024-04-02"
+    },
+    {
+      "ticker": "NVDA",
+      "company_name": "NVIDIA Corporation",
+      "sector": "Semiconductors",
+      "quantity": 30,
+      "purchase_price": 95.00,
+      "invested_amount": 2850.00,
+      "purchase_date": "2024-06-10"
+    },
+    {
+      "ticker": "JNJ",
+      "company_name": "Johnson & Johnson",
+      "sector": "Healthcare",
+      "quantity": 20,
+      "purchase_price": 152.50,
+      "invested_amount": 3050.00,
+      "purchase_date": "2024-05-20"
+    },
+    {
+      "ticker": "V",
+      "company_name": "Visa Inc.",
+      "sector": "Financial Services",
+      "quantity": 10,
+      "purchase_price": 275.00,
+      "invested_amount": 2750.00,
+      "purchase_date": "2024-07-08"
+    }
+  ]
+}
