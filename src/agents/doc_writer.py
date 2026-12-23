@@ -92,6 +92,18 @@ Overall, **{portfolio_summary['portfolio_name']}** is well-structured for long-t
 {reference_bullets}
 """
 
+def _extract_text(content: Any) -> str:
+    if isinstance(content, str):
+        return content.strip()
+    if isinstance(content, list):
+        parts: list[str] = []
+        for block in content:
+            if isinstance(block, dict) and isinstance(block.get("text"), str):
+                parts.append(block["text"])
+            elif isinstance(block, str):
+                parts.append(block)
+        return "\n".join(parts).strip()
+    return str(content).strip()
 
 def create_doc_writer_node(settings: Settings) -> Callable[[AgentState], dict[str, Any]]:
     """Build the `doc_writer_agent` LangGraph node."""
@@ -135,7 +147,7 @@ def create_doc_writer_node(settings: Settings) -> Callable[[AgentState], dict[st
                     HumanMessage(content=prompt),
                 ]
             )
-            report_md = str(response.content)
+            report_md = _extract_text(response.content)
 
         return {
             "report_markdown": report_md,
@@ -149,3 +161,4 @@ def create_doc_writer_node(settings: Settings) -> Callable[[AgentState], dict[st
         }
 
     return doc_writer_agent
+
